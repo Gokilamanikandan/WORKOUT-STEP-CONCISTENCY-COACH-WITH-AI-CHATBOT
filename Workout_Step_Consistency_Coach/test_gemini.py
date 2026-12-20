@@ -4,7 +4,7 @@ from google import genai
 
 load_dotenv()
 
-api_key = "AQ.Ab8RN6KuHiCG74AbVACAw_ERRDZAiId_fRxSrBAcGucorlUHLw"
+api_key = "YOUR API KEY PASTE HERE"
 
 if not api_key:
     print("API KEY NOT FOUND - Check your .env file")
